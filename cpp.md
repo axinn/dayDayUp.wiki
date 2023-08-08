@@ -12,3 +12,5 @@
 * `dynamic_cast` 安全地转换继承体系中的类型(包括void*)，up or down or sideways转换指针或引用，转换失败时返回空指针(指针到指针转换时)、或者throw bad_cast(引用到引用转换时)。
 * `const_cast` 
 * `reinterpreter_cast`
+* shared_ptr就像是直升机上用多条钢丝绳掉了一个重物，重物就是shared_ptr管理的对象，每条钢丝绳就是对一个对象的引用，钢丝绳的数量就是use_count。
+* 多线程就像汽车跑在多车道的公路上，每辆汽车是一个task，公路就是thread。
