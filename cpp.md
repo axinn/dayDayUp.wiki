@@ -14,3 +14,4 @@
 * `reinterpreter_cast`
 * shared_ptr就像是直升机上用多条钢丝绳掉了一个重物，重物就是shared_ptr管理的对象，每条钢丝绳就是对一个对象的引用，钢丝绳的数量就是use_count。
 * 多线程就像汽车跑在多车道的公路上，每辆汽车是一个task，公路就是thread。
+* <==>: three_way_comparision, 比较运算符返回0或>0或<0，与之对应的是two_way_comparision，返回true或false.
