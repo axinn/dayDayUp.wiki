@@ -19,4 +19,5 @@
 * 偏特化 vs 全特化: 
 * 函数模板不能被偏特化（partially specialized）, 原因在于特化的函数模板不参与函数重载。[[why not partially specialized]](http://www.gotw.ca/publications/mill17.htm)
 * 函数return是copy还是move？
+> return id_expression时执行move构造函数，return function或lambda或?:时执行copy构造函数. [[id-expression]](https://timsong-cpp.github.io/cppwp/n4659/class.copy.elision#3)
 * C语言中的typedef struct语法，略显clumsy，要求在使用的时候要带上struct或enum等前缀，typedef别名可以避免这种冗余。[[typedef example]](https://stackoverflow.com/questions/30370036/how-a-struct-being-typedef-ed-to-multiple-names)
