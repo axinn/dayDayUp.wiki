@@ -17,6 +17,6 @@
 * <==>: three_way_comparision, 比较运算符返回0或>0或<0，与之对应的是two_way_comparision，返回true或false.
 * constexpr vs const: 
 * 偏特化 vs 全特化: 
-* 函数模板不能被偏特化（partially specialized）, 原因在于特化的函数模板不参与函数重载。[http://www.gotw.ca/publications/mill17.htm]
+* 函数模板不能被偏特化（partially specialized）, 原因在于特化的函数模板不参与函数重载。[[why not partially specialized]](http://www.gotw.ca/publications/mill17.htm)
 * 函数return是copy还是move？
-* 
+* C语言中的typedef struct语法，略显clumsy，要求在使用的时候要带上struct或enum等前缀，typedef别名可以避免这种冗余。[[typedef example]](https://stackoverflow.com/questions/30370036/how-a-struct-being-typedef-ed-to-multiple-names)
