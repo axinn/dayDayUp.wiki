@@ -21,4 +21,4 @@
 * 函数return是copy还是move？
 > return id_expression时执行move构造函数，return function或lambda或?:时执行copy构造函数. [[id-expression]](https://timsong-cpp.github.io/cppwp/n4659/class.copy.elision#3)
 * C语言中的typedef struct语法，略显clumsy，要求在使用的时候要带上struct或enum等前缀，typedef别名可以避免这种冗余。[[typedef example]](https://stackoverflow.com/questions/30370036/how-a-struct-being-typedef-ed-to-multiple-names)
-* 前向声明(forward declaration)需要namespace的。
+* 前向声明(forward declaration)需要namespace的，且位置在全局空间。
